@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | SkyTrail</title>
+
+    <!-- Tailwind -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Your base styles -->
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="booking.css">
+</head>
+
+<body class="font-sans text-[#0f2b46]">
+
+    <div class="page-bg"></div>
+    <header class="navbar">
+        <nav class="nav-wrapper" aria-label="Main navigation">
+            <div class="nav-left">
+                <a href="#" class="logo" aria-label="Travel booking logo">
+                    <span class="logo-mark" aria-hidden="true">
+                        <span class="logo-sun"></span>
+                        <span class="logo-peak left-peak"></span>
+                        <span class="logo-peak right-peak"></span>
+                    </span>
+                    SkyTrail
+                </a>
+                <button class="nav-button" type="button">Home</button>
+                <button class="nav-button" type="button"
+                    onclick="alert('Contact information: +91 8281542792')">Contact</button>
+                <button class="nav-button" type="button">About</button>
+            </div>
+            <div class="nav-right">
+                <button class="nav-button" type="button" onclick="window.location.href='login.html'">Login</button>
+                <button class="nav-button" type="button"
+                    onclick="window.location.href='register.html'">Register</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+
+    <main class="max-w-6xl mx-auto px-4 mt-6">
+
+
+        <div class="text-center mb-6">
+            <p class="text-xs text-blue-400 uppercase tracking-wide">Booking</p>
+            <h2 class="text-xl font-semibold">Choose your destination</h2>
+        </div>
+
+        <!-- GRID -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+            <!-- TOKYO -->
+
+            <div class="card-glass hover-card">
+                <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf" class="img-card">
+                <p class="country">Japan</p>
+                <h3 class="title">Tokyo</h3>
+                <p class="desc">Futuristic skyline & culture blend.</p>
+
+
+                <select class="input">
+                    <option>Select Resort</option>
+                    <option>Tokyo Grand Hotel</option>
+                    <option>Sakura Stay</option>
+                </select>
+
+                <input type="date" class="input">
+
+                <div class="flex gap-2">
+                    <input type="time" class="input">
+                    <input type="time" class="input">
+                </div>
+
+                <div class="flex gap-2 text-xs">
+                    <button class="pill">1</button>
+                    <button class="pill">2</button>
+                    <button class="pill">3+</button>
+                </div>
+
+                <button class="book-btn">Book Now</button>
+
+
+            </div>
+
+            <!-- PARIS -->
+
+            <div class="card-glass hover-card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" class="img-card">
+                <p class="country">France</p>
+                <h3 class="title">Paris</h3>
+                <p class="desc">Romantic and iconic landmarks.</p>
+
+
+                <select class="input">
+                    <option>Select Resort</option>
+                    <option>Eiffel View Hotel</option>
+                </select>
+
+                <input type="date" class="input">
+                <div class="flex gap-2">
+                    <input type="time" class="input">
+                    <input type="time" class="input">
+                </div>
+
+                <div class="flex gap-2 text-xs">
+                    <button class="pill">1</button>
+                    <button class="pill">2</button>
+                </div>
+
+                <button class="book-btn">Book Now</button>
+
+
+            </div>
+
+            <!-- DUBAI -->
+
+            <div class="card-glass hover-card">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c" class="img-card">
+                <p class="country">UAE</p>
+                <h3 class="title">Dubai</h3>
+                <p class="desc">Luxury & desert adventures.</p>
+
+
+                <select class="input">
+                    <option>Select Resort</option>
+                    <option>Burj View Resort</option>
+                </select>
+
+                <input type="date" class="input">
+                <div class="flex gap-2">
+                    <input type="time" class="input">
+                    <input type="time" class="input">
+                </div>
+
+                <div class="flex gap-2 text-xs">
+                    <button class="pill">1</button>
+                    <button class="pill">2</button>
+                    <button class="pill">3+</button>
+                </div>
+
+                <button class="book-btn">Book Now</button>
+                ```
+
+            </div>
+
+            <!-- SYDNEY -->
+
+            <div class="card-glass hover-card">
+                <img src="https://images.unsplash.com/photo-1523428461295-92770e70d7ae" class="img-card">
+                <p class="country">Australia</p>
+                <h3 class="title">Sydney</h3>
+                <p class="desc">Beaches and harbor views.</p>
+
+
+                <select class="input">
+                    <option>Select Resort</option>
+                    <option>Harbour View Hotel</option>
+                </select>
+
+                <input type="date" class="input">
+                <div class="flex gap-2">
+                    <input type="time" class="input">
+                    <input type="time" class="input">
+                </div>
+
+                <div class="flex gap-2 text-xs">
+                    <button class="pill">1</button>
+                    <button class="pill">2</button>
+                </div>
+
+                <button class="book-btn">Book Now</button>
+
+
+            </div>
+
+            <!-- ROME -->
+
+            <div class="card-glass hover-card">
+                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5" class="img-card">
+                <p class="country">Italy</p>
+                <h3 class="title">Rome</h3>
+                <p class="desc">Historic landmarks & culture.</p>
+
+
+                <select class="input">
+                    <option>Select Resort</option>
+                    <option>Roman Heritage Hotel</option>
+                </select>
+
+                <input type="date" class="input">
+                <div class="flex gap-2">
+                    <input type="time" class="input">
+                    <input type="time" class="input">
+                </div>
+
+                <div class="flex gap-2 text-xs">
+                    <button class="pill">1</button>
+                    <button class="pill">2</button>
+                </div>
+
+                <button class="book-btn">Book Now</button>
+
+
+            </div>
+
+            <!-- BALI -->
+
+            <div class="card-glass hover-card">
+                <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063" class="img-card">
+                <p class="country">Indonesia</p>
+                <h3 class="title">Bali</h3>
+                <p class="desc">Tropical escape & resorts.</p>
+
+                ```
+                <select class="input">
+                    <option>Select Resort</option>
+                    <option>Ocean View Resort</option>
+                </select>
+
+                <input type="date" class="input">
+                <div class="flex gap-2">
+                    <input type="time" class="input">
+                    <input type="time" class="input">
+                </div>
+
+                <div class="flex gap-2 text-xs">
+                    <button class="pill">1</button>
+                    <button class="pill">2</button>
+                    <button class="pill">3+</button>
+                </div>
+
+                <button class="book-btn">Book Now</button>
+                ```
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+</body>
+
+</html>

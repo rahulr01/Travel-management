@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Travel Booking System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@8..144,400..700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+
+<body>
+  <div class="page-bg"></div>
+  <header class="navbar">
+    <nav class="nav-wrapper" aria-label="Main navigation">
+      <div class="nav-left">
+        <a href="#" class="logo" aria-label="Travel booking logo">
+          <span class="logo-mark" aria-hidden="true">
+            <span class="logo-sun"></span>
+            <span class="logo-peak left-peak"></span>
+            <span class="logo-peak right-peak"></span>
+          </span>
+          SkyTrail
+        </a>
+        <button class="nav-button" type="button" onclick="window.location.href='index.html'">Home</button>
+        <button class="nav-button" type="button"
+          onclick="alert('Contact information ; +91 8281542792')">Contact</button>
+        <button class="nav-button" type="button" onclick="window.location.href='about.html'">About</button>
+      </div>
+      <div class="nav-right">
+        <button class="nav-button" type="button" onclick="window.location.href='login.html'">Login</button>
+        <button class="nav-button" type="button" onclick="window.location.href='register.html'">Register</button>
+      </div>
+    </nav>
+  </header>
+  <section class="card">
+
+    <main class="auth-section">
+      <div class="auth-card">
+        <p class="section-kicker">Welcome Back</p>
+        <h2>Login to your account</h2>
+        <form>
+          <div class="input-group">
+            <label>Username</label>
+            <input type="text" placeholder="Enter username" required>
+          </div>
+
+          <div class="input-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter password" required>
+          </div>
+
+          <button class="nav-button nav-button-primary" type="submit" onclick="window.location.href='booking.html'">
+            Login
+          </button>
+        </form>
+
+        <p class="auth-footer">
+          Don’t have an account? <a href="register.html">Register</a>
+        </p>
+
+
+      </div>
+    </main>
+
+  </section>
+</body>
+
+</html>
